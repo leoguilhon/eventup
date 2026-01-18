@@ -1,0 +1,503 @@
+[
+    {
+      "id": 1,
+      "title": "Noite de Jazz na Paulista",
+      "date": "2026-03-15",
+      "time": "20:00",
+      "location": "Av. Paulista, 1000 - Bela Vista, São Paulo - SP",
+      "category": "musica",
+      "image": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=1200&auto=format&fit=crop",
+      "description": "Apresentação de jazz com banda ao vivo em espaço aberto na Av. Paulista."
+    },
+    {
+      "id": 2,
+      "title": "Coral ao Pôr do Sol em Copacabana",
+      "date": "2026-04-10",
+      "time": "18:30",
+      "location": "Praia de Copacabana, Posto 5 - Rio de Janeiro - RJ",
+      "category": "musica",
+      "image": "https://images.unsplash.com/photo-1511192336575-5a79af67a629?q=80&w=1200&auto=format&fit=crop",
+      "description": "Grupo de coral se apresenta com repertório popular à beira-mar."
+    },
+    {
+      "id": 3,
+      "title": "Ensaio Aberto de Orquestra Popular",
+      "date": "2026-05-22",
+      "time": "19:30",
+      "location": "Praça da Liberdade, s/n - Funcionários, Belo Horizonte - MG",
+      "category": "musica",
+      "image": "https://images.unsplash.com/photo-1445452916036-9022dfd33aa8?q=80&w=1200&auto=format&fit=crop",
+      "description": "Orquestra popular abre os ensaios ao público, com regente comentando cada obra."
+    },
+    {
+      "id": 4,
+      "title": "Samba na Lapa",
+      "date": "2026-06-08",
+      "time": "21:00",
+      "location": "Arcos da Lapa, Centro - Rio de Janeiro - RJ",
+      "category": "musica",
+      "image": "https://images.unsplash.com/photo-1519861531473-9200262188bf?q=80&w=1200&auto=format&fit=crop",
+      "description": "Roda de samba tradicional com convidados especiais no coração da Lapa."
+    },
+    {
+      "id": 5,
+      "title": "Festival de Bandas Independentes",
+      "date": "2026-07-13",
+      "time": "16:00",
+      "location": "Rua Augusta, 500 - Consolação, São Paulo - SP",
+      "category": "musica",
+      "image": "https://images.unsplash.com/photo-1511379938547-c1f69419868d?q=80&w=1200&auto=format&fit=crop",
+      "description": "Festival ao ar livre com bandas independentes de rock, pop e indie."
+    },
+    {
+      "id": 6,
+      "title": "Chorinho na Praça XV",
+      "date": "2026-08-03",
+      "time": "17:00",
+      "location": "Praça XV de Novembro, Centro - Florianópolis - SC",
+      "category": "musica",
+      "image": "https://images.unsplash.com/photo-1523755231516-e43fd2e8dca5?q=80&w=1200&auto=format&fit=crop",
+      "description": "Roda de choro instrumental com músicos locais na praça histórica."
+    },
+    {
+      "id": 7,
+      "title": "Seresta no Centro Histórico",
+      "date": "2026-09-01",
+      "time": "19:00",
+      "location": "Pelourinho, Largo do Cruzeiro de São Francisco - Salvador - BA",
+      "category": "musica",
+      "image": "https://images.unsplash.com/photo-1506157786151-b8491531f063?q=80&w=1200&auto=format&fit=crop",
+      "description": "Seresta com clássicos da música brasileira pelas ruas do Pelourinho."
+    },
+    {
+      "id": 8,
+      "title": "Encontro de Corais Universitários",
+      "date": "2026-10-10",
+      "time": "15:00",
+      "location": "UnB - Campus Darcy Ribeiro, Asa Norte - Brasília - DF",
+      "category": "musica",
+      "image": "https://images.unsplash.com/photo-1497032205916-ac775f0649ae?q=80&w=1200&auto=format&fit=crop",
+      "description": "Apresentações de corais universitários de diferentes estados do Brasil."
+    },
+    {
+      "id": 9,
+      "title": "MPB nas Docas",
+      "date": "2026-11-05",
+      "time": "20:30",
+      "location": "Estação das Docas, Av. Boulevard Castilhos França, s/n - Belém - PA",
+      "category": "musica",
+      "image": "https://images.unsplash.com/photo-1518972559570-7cc1309f3229?q=80&w=1200&auto=format&fit=crop",
+      "description": "Show de MPB com artistas locais às margens da Baía do Guajará."
+    },
+    {
+      "id": 10,
+      "title": "Sarau Musical no Parque Barigui",
+      "date": "2026-12-01",
+      "time": "16:30",
+      "location": "Parque Barigui, Alameda Ecológica Burle Marx - Curitiba - PR",
+      "category": "musica",
+      "image": "https://images.unsplash.com/photo-1497032628192-86f99bcd76bc?q=80&w=1200&auto=format&fit=crop",
+      "description": "Sarau aberto com espaço para apresentações de voz e violão."
+    },
+    {
+      "id": 11,
+      "title": "Yoga ao Amanhecer na Praia",
+      "date": "2026-01-18",
+      "time": "06:00",
+      "location": "Praia de Boa Viagem, próximo ao nº 4000 - Recife - PE",
+      "category": "bem-estar",
+      "image": "https://images.unsplash.com/photo-1445384763658-0400939829cd?q=80&w=1200&auto=format&fit=crop",
+      "description": "Prática de yoga ao nascer do sol com foco em respiração e alongamento."
+    },
+    {
+      "id": 12,
+      "title": "Caminhada Guiada na Lagoa Rodrigo de Freitas",
+      "date": "2026-02-10",
+      "time": "08:00",
+      "location": "Av. Epitácio Pessoa, 1500 - Lagoa, Rio de Janeiro - RJ",
+      "category": "bem-estar",
+      "image": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=1200&auto=format&fit=crop",
+      "description": "Caminhada em grupo ao redor da lagoa, com alongamentos leves e hidratação."
+    },
+    {
+      "id": 13,
+      "title": "Meditação Guiada no Ibirapuera",
+      "date": "2026-03-05",
+      "time": "07:30",
+      "location": "Parque Ibirapuera, Portão 3 - Vila Mariana, São Paulo - SP",
+      "category": "bem-estar",
+      "image": "https://images.unsplash.com/photo-1517832207067-4db24a2ae47c?q=80&w=1200&auto=format&fit=crop",
+      "description": "Sessão de meditação guiada ao ar livre, indicada para todos os níveis."
+    },
+    {
+      "id": 14,
+      "title": "Aula de Alongamento Funcional na Orla",
+      "date": "2026-04-02",
+      "time": "07:00",
+      "location": "Av. Beira-Mar, 2500 - Meireles, Fortaleza - CE",
+      "category": "bem-estar",
+      "image": "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&w=1200&auto=format&fit=crop",
+      "description": "Aula de alongamento com foco em postura e mobilidade, em frente ao mar."
+    },
+    {
+      "id": 15,
+      "title": "Caminhada Ecológica no Parque das Dunas",
+      "date": "2026-05-09",
+      "time": "08:30",
+      "location": "Parque das Dunas, Av. Alm. Alexandrino de Alencar, 1001 - Natal - RN",
+      "category": "bem-estar",
+      "image": "https://images.unsplash.com/photo-1532298229144-0ec0c57515c7?q=80&w=1200&auto=format&fit=crop",
+      "description": "Trilha guiada com explicações sobre a vegetação e pausas para respiração consciente."
+    },
+    {
+      "id": 16,
+      "title": "Tai Chi no Parque Mangal das Garças",
+      "date": "2026-06-01",
+      "time": "09:00",
+      "location": "Parque Mangal das Garças, Av. Blvd. Castilhos França, s/n - Belém - PA",
+      "category": "bem-estar",
+      "image": "https://images.unsplash.com/photo-1512295767273-ac109ac3acfa?q=80&w=1200&auto=format&fit=crop",
+      "description": "Sessão de Tai Chi Chuan com instrutor, ideal para iniciantes."
+    },
+    {
+      "id": 17,
+      "title": "Yoga Restaurativa na Praça da Independência",
+      "date": "2026-07-07",
+      "time": "17:30",
+      "location": "Praça da Independência, Centro - João Pessoa - PB",
+      "category": "bem-estar",
+      "image": "https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=1200&auto=format&fit=crop",
+      "description": "Aula de yoga restaurativa focada em relaxamento e alívio de tensões."
+    },
+    {
+      "id": 18,
+      "title": "Grupo de Corrida no Parque Barigui",
+      "date": "2026-08-20",
+      "time": "07:00",
+      "location": "Parque Barigui, Alameda Ecológica Burle Marx - Curitiba - PR",
+      "category": "bem-estar",
+      "image": "https://images.unsplash.com/photo-1502810190503-8303352d0dd1?q=80&w=1200&auto=format&fit=crop",
+      "description": "Treino leve de corrida com acompanhamento de educador físico."
+    },
+    {
+      "id": 19,
+      "title": "Aula de Pilates ao Ar Livre",
+      "date": "2026-09-14",
+      "time": "09:30",
+      "location": "Parque Farroupilha (Redenção), Av. João Pessoa, s/n - Porto Alegre - RS",
+      "category": "bem-estar",
+      "image": "https://images.unsplash.com/photo-1517832207067-4db24a2ae47c?q=80&w=1200&auto=format&fit=crop",
+      "description": "Prática de pilates solo em ambiente aberto, com foco em core e postura."
+    },
+    {
+      "id": 20,
+      "title": "Respiração Consciente na Esplanada",
+      "date": "2026-10-22",
+      "time": "18:00",
+      "location": "Esplanada dos Ministérios, Brasília - DF",
+      "category": "bem-estar",
+      "image": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?q=80&w=1200&auto=format&fit=crop",
+      "description": "Encontro de prática de respiração consciente e breve meditação guiada."
+    },
+    {
+      "id": 21,
+      "title": "Feira de Comida de Rua na Liberdade",
+      "date": "2026-01-25",
+      "time": "11:00",
+      "location": "Praça da Liberdade, Liberdade - São Paulo - SP",
+      "category": "gastronomia",
+      "image": "https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?q=80&w=1200&auto=format&fit=crop",
+      "description": "Feira com barracas de comida de rua, pratos orientais e sobremesas típicas."
+    },
+    {
+      "id": 22,
+      "title": "Festival de Acarajé no Pelourinho",
+      "date": "2026-02-12",
+      "time": "15:00",
+      "location": "Pelourinho, Largo Terreiro de Jesus - Salvador - BA",
+      "category": "gastronomia",
+      "image": "https://images.unsplash.com/photo-1495546968767-f0573cca821e?q=80&w=1200&auto=format&fit=crop",
+      "description": "Barracas com diferentes versões de acarajé, vatapá e caruru."
+    },
+    {
+      "id": 23,
+      "title": "Piquenique Gastronômico no Parque Lage",
+      "date": "2026-03-19",
+      "time": "13:00",
+      "location": "Parque Lage, Rua Jardim Botânico, 414 - Jardim Botânico, Rio de Janeiro - RJ",
+      "category": "gastronomia",
+      "image": "https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?q=80&w=1200&auto=format&fit=crop",
+      "description": "Encontro para compartilhar pratos feitos em casa, com troca de receitas."
+    },
+    {
+      "id": 24,
+      "title": "Feira de Queijos Artesanais de Minas",
+      "date": "2026-04-28",
+      "time": "10:00",
+      "location": "Mercado Central de Belo Horizonte, Av. Augusto de Lima, 744 - BH - MG",
+      "category": "gastronomia",
+      "image": "https://images.unsplash.com/photo-1543353071-873f17a7a088?q=80&w=1200&auto=format&fit=crop",
+      "description": "Degustação de queijos artesanais de várias regiões de Minas Gerais."
+    },
+    {
+      "id": 25,
+      "title": "Noite de Massas em Porto Alegre",
+      "date": "2026-05-30",
+      "time": "19:00",
+      "location": "Rua Padre Chagas, 300 - Moinhos de Vento, Porto Alegre - RS",
+      "category": "gastronomia",
+      "image": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?q=80&w=1200&auto=format&fit=crop",
+      "description": "Restaurantes da rua se unem para oferecer menu especial de massas."
+    },
+    {
+      "id": 26,
+      "title": "Rota do Café Especial em Curitiba",
+      "date": "2026-06-18",
+      "time": "15:00",
+      "location": "Largo da Ordem, Centro Histórico - Curitiba - PR",
+      "category": "gastronomia",
+      "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1200&auto=format&fit=crop",
+      "description": "Tour por cafeterias com degustação guiada de cafés especiais."
+    },
+    {
+      "id": 27,
+      "title": "Festival de Comida Nordestina",
+      "date": "2026-07-21",
+      "time": "12:00",
+      "location": "Rua da Aurora, 925 - Boa Vista, Recife - PE",
+      "category": "gastronomia",
+      "image": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?q=80&w=1200&auto=format&fit=crop",
+      "description": "Pratos típicos como baião de dois, carne de sol, pamonha e muito mais."
+    },
+    {
+      "id": 28,
+      "title": "Noite de Tapas Brasileiras",
+      "date": "2026-08-15",
+      "time": "19:30",
+      "location": "Rua 24 de Outubro, 1450 - Goiânia - GO",
+      "category": "gastronomia",
+      "image": "https://images.unsplash.com/photo-1525755662778-989d0524087e?q=80&w=1200&auto=format&fit=crop",
+      "description": "Pequenos pratos inspirados em ingredientes brasileiros, servidos em formato de tapas."
+    },
+    {
+      "id": 29,
+      "title": "Feira Vegana na Redenção",
+      "date": "2026-09-25",
+      "time": "11:00",
+      "location": "Parque Farroupilha (Redenção), Av. João Pessoa, s/n - Porto Alegre - RS",
+      "category": "gastronomia",
+      "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=1200&auto=format&fit=crop",
+      "description": "Feira de comida vegana com opções salgadas, doces e bebidas."
+    },
+    {
+      "id": 30,
+      "title": "Encontro de Food Trucks na Beira-Mar",
+      "date": "2026-10-19",
+      "time": "17:00",
+      "location": "Av. Beira-Mar Norte, 1800 - Florianópolis - SC",
+      "category": "gastronomia",
+      "image": "https://images.unsplash.com/photo-1525755662778-989d0524087e?q=80&w=1200&auto=format&fit=crop",
+      "description": "Food trucks com diversas culinárias: mexicana, hambúrgueres artesanais, doces e mais."
+    },
+    {
+      "id": 31,
+      "title": "Clube de Leitura na Biblioteca Mário de Andrade",
+      "date": "2026-01-20",
+      "time": "18:30",
+      "location": "Biblioteca Mário de Andrade, Rua da Consolação, 94 - São Paulo - SP",
+      "category": "literatura",
+      "image": "https://images.unsplash.com/photo-1495446815901-a7297e633e8d?q=80&w=1200&auto=format&fit=crop",
+      "description": "Encontro mensal para discutir obras da literatura brasileira contemporânea."
+    },
+    {
+      "id": 32,
+      "title": "Sarau de Poesia na Cinelândia",
+      "date": "2026-02-08",
+      "time": "19:00",
+      "location": "Praça Floriano (Cinelândia), Centro - Rio de Janeiro - RJ",
+      "category": "literatura",
+      "image": "https://images.unsplash.com/photo-1457694587812-e8bf29a43845?q=80&w=1200&auto=format&fit=crop",
+      "description": "Sarau aberto com microfone livre para declamação de poemas autorais e clássicos."
+    },
+    {
+      "id": 33,
+      "title": "Encontro de Escrita Criativa",
+      "date": "2026-03-17",
+      "time": "17:00",
+      "location": "Livraria Cultura, Av. Paulista, 2073 - São Paulo - SP",
+      "category": "literatura",
+      "image": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?q=80&w=1200&auto=format&fit=crop",
+      "description": "Grupo de escrita criativa com exercícios práticos e troca de textos."
+    },
+    {
+      "id": 34,
+      "title": "Roda de Leitura Infantil",
+      "date": "2026-04-11",
+      "time": "10:00",
+      "location": "Biblioteca Pública do Paraná, Rua Cândido Lopes, 133 - Curitiba - PR",
+      "category": "literatura",
+      "image": "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?q=80&w=1200&auto=format&fit=crop",
+      "description": "Leitura de contos infantis e atividades lúdicas para crianças."
+    },
+    {
+      "id": 35,
+      "title": "Lançamento de Autores Independentes",
+      "date": "2026-05-26",
+      "time": "19:30",
+      "location": "Livraria Leitura, BH Shopping - Belo Horizonte - MG",
+      "category": "literatura",
+      "image": "https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=1200&auto=format&fit=crop",
+      "description": "Sessão de autógrafos e bate-papo com autores independentes."
+    },
+    {
+      "id": 36,
+      "title": "Clube de Leitura de Ficção Científica",
+      "date": "2026-06-18",
+      "time": "18:00",
+      "location": "Livraria Martins Fontes, Av. Paulista, 509 - São Paulo - SP",
+      "category": "literatura",
+      "image": "https://images.unsplash.com/photo-1528207776546-365bb710ee93?q=80&w=1200&auto=format&fit=crop",
+      "description": "Discussão de clássicos e novas obras da ficção científica mundial."
+    },
+    {
+      "id": 37,
+      "title": "Círculo de Leitura Feminista",
+      "date": "2026-07-09",
+      "time": "19:00",
+      "location": "Casa de Cultura da Mulher Brasileira, Centro - Fortaleza - CE",
+      "category": "literatura",
+      "image": "https://images.unsplash.com/photo-1457364887197-9150188c107b?q=80&w=1200&auto=format&fit=crop",
+      "description": "Leitura e debate de textos escritos por mulheres de diferentes épocas."
+    },
+    {
+      "id": 38,
+      "title": "Sarau Literário na Redenção",
+      "date": "2026-08-23",
+      "time": "16:00",
+      "location": "Parque Farroupilha (Redenção), Av. João Pessoa, s/n - Porto Alegre - RS",
+      "category": "literatura",
+      "image": "https://images.unsplash.com/photo-1495446815901-a7297e633e8d?q=80&w=1200&auto=format&fit=crop",
+      "description": "Leitura de contos, crônicas e poemas ao ar livre."
+    },
+    {
+      "id": 39,
+      "title": "Encontro de Leitura de Clássicos",
+      "date": "2026-09-14",
+      "time": "18:30",
+      "location": "Biblioteca Nacional, Av. Rio Branco, 219 - Centro, Rio de Janeiro - RJ",
+      "category": "literatura",
+      "image": "https://images.unsplash.com/photo-1455884981818-54cb785db6fc?q=80&w=1200&auto=format&fit=crop",
+      "description": "Discussão de clássicos da literatura brasileira e portuguesa."
+    },
+    {
+      "id": 40,
+      "title": "Maratona de Leitura 24h",
+      "date": "2026-10-05",
+      "time": "09:00",
+      "location": "Centro Cultural Banco do Brasil (CCBB), SCES Trecho 2 - Brasília - DF",
+      "category": "literatura",
+      "image": "https://images.unsplash.com/photo-1517511620798-cec17d428bc0?q=80&w=1200&auto=format&fit=crop",
+      "description": "Maratona de leitura aberta, com turnos de leitores revezando durante 24 horas."
+    },
+    {
+      "id": 41,
+      "title": "Curso Introdutório de Fotografia",
+      "date": "2026-01-29",
+      "time": "19:00",
+      "location": "Senac Lapa Scipião, R. Scipião, 67 - Lapa, São Paulo - SP",
+      "category": "cursos",
+      "image": "https://images.unsplash.com/photo-1516031190212-da133013de50?q=80&w=1200&auto=format&fit=crop",
+      "description": "Curso básico de fotografia digital, com aulas teóricas e práticas."
+    },
+    {
+      "id": 42,
+      "title": "Oficina de Horta Urbana e Compostagem",
+      "date": "2026-02-22",
+      "time": "09:00",
+      "location": "Sesc Pompeia, R. Clélia, 93 - Pompeia, São Paulo - SP",
+      "category": "cursos",
+      "image": "https://images.unsplash.com/photo-1461354464878-ad92f492a5a0?q=80&w=1200&auto=format&fit=crop",
+      "description": "Oficina prática de montagem de horta em pequenos espaços e compostagem caseira."
+    },
+    {
+      "id": 43,
+      "title": "Curso de Introdução à Programação",
+      "date": "2026-03-10",
+      "time": "18:30",
+      "location": "Campus Senai CETIQT, Riachuelo, 1 - Riachuelo, Rio de Janeiro - RJ",
+      "category": "cursos",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop",
+      "description": "Curso introdutório de lógica de programação voltado para iniciantes."
+    },
+    {
+      "id": 44,
+      "title": "Workshop de Design para Iniciantes",
+      "date": "2026-04-20",
+      "time": "19:00",
+      "location": "Senac Pelotas, R. Gonçalves Chaves, 602 - Centro, Pelotas - RS",
+      "category": "cursos",
+      "image": "https://images.unsplash.com/photo-1526498460520-4c246339dccb?q=80&w=1200&auto=format&fit=crop",
+      "description": "Workshop introdutório de design gráfico com foco em composição e tipografia."
+    },
+    {
+      "id": 45,
+      "title": "Oficina de Cozinha Saudável",
+      "date": "2026-05-16",
+      "time": "15:00",
+      "location": "Sesc Campo Limpo, Rua Nossa Senhora do Bom Conselho, 120 - São Paulo - SP",
+      "category": "cursos",
+      "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=1200&auto=format&fit=crop",
+      "description": "Oficina prática com receitas saudáveis e econômicas para o dia a dia."
+    },
+    {
+      "id": 46,
+      "title": "Curso de Escrita Criativa para Iniciantes",
+      "date": "2026-06-12",
+      "time": "18:30",
+      "location": "Casa das Rosas, Av. Paulista, 37 - Bela Vista, São Paulo - SP",
+      "category": "cursos",
+      "image": "https://images.unsplash.com/photo-1513161455079-7dc1de15ef3e?q=80&w=1200&auto=format&fit=crop",
+      "description": "Curso com exercícios de escrita e técnicas para desbloquear a criatividade."
+    },
+    {
+      "id": 47,
+      "title": "Curso de Introdução ao Teatro",
+      "date": "2026-07-08",
+      "time": "19:00",
+      "location": "Teatro Vila Velha, Av. Sete de Setembro, s/n - Salvador - BA",
+      "category": "cursos",
+      "image": "https://images.unsplash.com/photo-1512428559087-560fa5ceab42?q=80&w=1200&auto=format&fit=crop",
+      "description": "Curso introdutório com jogos teatrais e expressão corporal."
+    },
+    {
+      "id": 48,
+      "title": "Oficina de Música para Crianças",
+      "date": "2026-08-27",
+      "time": "14:00",
+      "location": "Centro Cultural Banco do Brasil, Praça da Liberdade, 450 - Belo Horizonte - MG",
+      "category": "cursos",
+      "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200&auto=format&fit=crop",
+      "description": "Oficina lúdica de musicalização infantil com instrumentos simples."
+    },
+    {
+      "id": 49,
+      "title": "Curso Básico de Fotografia com Celular",
+      "date": "2026-09-18",
+      "time": "17:30",
+      "location": "Parque Dona Lindu, Av. Boa Viagem, s/n - Recife - PE",
+      "category": "cursos",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?q=80&w=1200&auto=format&fit=crop",
+      "description": "Curso rápido de fotografia usando apenas o celular, com prática ao ar livre."
+    },
+    {
+      "id": 50,
+      "title": "Oficina de Vídeo para Redes Sociais",
+      "date": "2026-10-29",
+      "time": "19:00",
+      "location": "Senac Fortaleza, Av. Tristão Gonçalves, 1245 - Fortaleza - CE",
+      "category": "cursos",
+      "image": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?q=80&w=1200&auto=format&fit=crop",
+      "description": "Oficina prática para criação e edição de vídeos curtos para redes sociais."
+    }
+  ]
+  

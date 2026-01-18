@@ -1,0 +1,84 @@
+[
+    {
+      "id": 0,
+      "name": "Leonardo Guilhon",
+      "role": "Fundador & CEO do EventUP",
+      "city": "Rio de Janeiro - RJ",
+      "email": "leonardo.guilhon@eventup.com",
+      "company": "EventUP",
+      "avatar": "/img/ceo.png"
+    },
+    {
+      "id": 1,
+      "name": "Marina Ribeiro",
+      "role": "Gerente de Projetos",
+      "city": "São Paulo - SP",
+      "email": "marina.ribeiro@eventup.com",
+      "company": "EventUP",
+      "avatar": "https://images.unsplash.com/photo-1544725176-7c40e5a71c5e?q=80&w=400&auto=format&fit=crop"
+    },
+    {
+      "id": 2,
+      "name": "Lucas Almeida",
+      "role": "Desenvolvedor Front-end",
+      "city": "Rio de Janeiro - RJ",
+      "email": "lucas.almeida@eventup.com",
+      "company": "EventUP",
+      "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=400&auto=format&fit=crop"
+    },
+    {
+      "id": 3,
+      "name": "Carolina Menezes",
+      "role": "UX/UI Designer",
+      "city": "Belo Horizonte - MG",
+      "email": "carolina.menezes@eventup.com",
+      "company": "EventUP",
+      "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=400&auto=format&fit=crop"
+    },
+    {
+      "id": 4,
+      "name": "Diego Santos",
+      "role": "Desenvolvedor Back-end",
+      "city": "Curitiba - PR",
+      "email": "diego.santos@eventup.com",
+      "company": "EventUP",
+      "avatar": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=400&auto=format&fit=crop"
+    },
+    {
+      "id": 5,
+      "name": "Fernanda Lopes",
+      "role": "Marketing e Comunicação",
+      "city": "Fortaleza - CE",
+      "email": "fernanda.lopes@eventup.com",
+      "company": "EventUP",
+      "avatar": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?q=80&w=400&auto=format&fit=crop"
+    },
+    {
+      "id": 6,
+      "name": "Rafael Carvalho",
+      "role": "Analista de Dados",
+      "city": "Brasília - DF",
+      "email": "rafael.carvalho@eventup.com",
+      "company": "EventUP",
+      "avatar": "https://images.unsplash.com/photo-1595152772835-219674b2a8a6?q=80&w=400&auto=format&fit=crop"
+    },
+    {
+      "id": 7,
+      "name": "Juliana Costa",
+      "role": "Gestora de Comunidade",
+      "city": "Salvador - BA",
+      "email": "juliana.costa@eventup.com",
+      "company": "EventUP",
+      "avatar": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=400&auto=format&fit=crop"
+    },
+    {
+      "id": 8,
+      "name": "Pedro Henrique",
+      "role": "Produtor de Eventos",
+      "city": "Porto Alegre - RS",
+      "email": "pedro.henrique@eventup.com",
+      "company": "EventUP",
+      "avatar": "https://images.unsplash.com/photo-1527980965255-d3b416303d12?q=80&w=400&auto=format&fit=crop"
+    }
+  ]
+  

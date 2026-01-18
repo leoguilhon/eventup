@@ -1,0 +1,460 @@
+/* HEADER */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(8px);
+  background: linear-gradient(
+    180deg,
+    rgba(7, 23, 46, 0.9),
+    rgba(11, 37, 74, 0.86)
+  );
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+}
+.header__content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 24px; /* 👈 dá respiro à esquerda e direita */
+}
+.header__nav {
+  display: flex;
+  align-items: center;
+  gap: 24px; /* 👈 mais espaço entre os itens */
+}
+.logo {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+  color: #e8f2ff; /* 👈 cor nova do título */
+  text-shadow: none; /* sem brilho, mais clean */
+}
+/* Logo (EventUP) sem hover e sem underline */
+.logo.logo--static,
+.logo.logo--static:visited,
+.logo.logo--static:hover,
+.logo.logo--static:active {
+  color: #e8f2ff;
+  text-decoration: none;
+  cursor: default;
+}
+.logo.logo--static:hover {
+  color: #e8f2ff; /* impede mudar pro teal */
+}
+.logo:hover {
+  color: var(--teal);
+}
+/* LOGO COMO LINK */
+.logo--link {
+  text-decoration: none; /* sem sublinhado */
+  color: #e8f2ff;
+  cursor: pointer;
+}
+
+/* sem hover chamativo */
+.logo--link:hover {
+  color: #8fc9ff; /* mantém igual */
+  text-decoration: none;
+}
+/* AUTH (Login/Cadastro) */
+.auth {
+  min-height: calc(100vh - 64px - 68px); /* header + footer */
+  display: grid;
+  place-items: center;
+  padding: 28px 16px;
+}
+
+.auth__card {
+  width: 100%;
+  max-width: 520px;
+  background: linear-gradient(180deg, var(--surface), var(--surface-2));
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+  padding: 22px;
+}
+
+.auth__title {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+.auth__subtitle {
+  margin: 8px 0 0;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.auth__form {
+  margin-top: 18px;
+  display: grid;
+  gap: 12px;
+}
+
+.auth__field label {
+  display: block;
+  font-size: 0.9rem;
+  color: #cfe4ff;
+  margin-bottom: 6px;
+}
+
+.auth__field input {
+  width: 100%;
+  padding: 12px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.06);
+  color: #e8f2ff;
+  outline: none;
+}
+
+.auth__field input:focus {
+  border-color: rgba(0, 138, 197, 0.55);
+  box-shadow: 0 0 0 3px rgba(0, 138, 197, 0.18);
+}
+
+.auth__error {
+  margin: 0;
+  color: #ff9a9a;
+  background: rgba(255, 154, 154, 0.12);
+  border: 1px solid rgba(255, 154, 154, 0.22);
+  padding: 10px 12px;
+  border-radius: 12px;
+}
+
+.auth__btn {
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(0, 138, 197, 0.22);
+  color: #e8f2ff;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.auth__btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.auth__hint {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.auth__hint a {
+  color: #e8f2ff;
+  text-decoration: none;
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.25);
+}
+
+.auth__hint a:hover {
+  border-bottom-color: rgba(255, 255, 255, 0.55);
+}
+
+.menu-btn {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.04);
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+.menu-btn span,
+.menu-btn::before,
+.menu-btn::after {
+  content: "";
+  display: block;
+  height: 2px;
+  width: 18px;
+  background: #fff;
+  border-radius: 2px;
+}
+.menu-btn span {
+  position: relative;
+}
+.menu-btn::before {
+  transform: translateY(-6px);
+}
+.menu-btn::after {
+  transform: translateY(6px);
+}
+@media (min-width: 768px) {
+  .menu-btn {
+    display: none;
+  }
+}
+
+/* FILTERBAR */
+.filterbar {
+  position: sticky;
+  top: 64px;
+  z-index: 15;
+  background: linear-gradient(
+    180deg,
+    rgba(11, 17, 32, 0.92),
+    rgba(11, 17, 32, 0.85)
+  );
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+.filterbar__row {
+  display: grid;
+  gap: 10px;
+  padding: 12px 0;
+  grid-template-columns: 1fr;
+}
+@media (min-width: 720px) {
+  .filterbar__row {
+    grid-template-columns: 1.4fr 0.8fr 0.8fr;
+  }
+}
+
+/* EVENT LIST + CARDS */
+.event-list {
+  display: grid;
+  gap: 16px;
+  padding: 18px 0 28px;
+  grid-template-columns: 1fr;
+}
+@media (min-width: 640px) {
+  .event-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+}
+@media (min-width: 1024px) {
+  .event-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+
+.event-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: linear-gradient(180deg, var(--surface), var(--surface-2));
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  transition: transform 0.08s ease, box-shadow 0.25s ease,
+    border-color 0.2s ease;
+}
+.event-card:hover {
+  transform: translateY(-2px);
+  border-color: #253b72;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45);
+}
+
+.event-card__media {
+  position: relative;
+  aspect-ratio: 16/10;
+  overflow: hidden;
+}
+.event-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: saturate(1.05) contrast(1.03);
+}
+
+/* Só para cards da equipe */
+.team-card__media {
+  aspect-ratio: 4 / 5; /* mais vertical, estilo foto de perfil */
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.team-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.pill {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  color: #eaf7ff;
+  background: rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+.pill--workshop {
+  box-shadow: 0 0 0 2px rgba(0, 138, 197, 0.35) inset;
+}
+.pill--feira {
+  box-shadow: 0 0 0 2px rgba(125, 255, 175, 0.35) inset;
+}
+.pill--mutirao {
+  box-shadow: 0 0 0 2px rgba(255, 206, 120, 0.35) inset;
+}
+.pill--esporte {
+  box-shadow: 0 0 0 2px rgba(255, 140, 140, 0.35) inset;
+}
+
+.event-card__body {
+  padding: 14px;
+  display: grid;
+  gap: 8px;
+}
+.event-card__date {
+  color: var(--muted);
+  font-size: 13px;
+}
+.event-card__title {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.35;
+}
+.event-card__desc {
+  margin: 0;
+  color: #cfe1ff;
+  min-height: 38px;
+}
+.event-card__meta {
+  margin-top: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.event-card__location {
+  color: #d8e9ff;
+  border: 1px dashed rgba(255, 255, 255, 0.18);
+  padding: 6px 10px;
+  border-radius: 10px;
+  font-size: 13px;
+}
+
+/* FOOTER */
+.footer {
+  margin-top: auto;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  background: linear-gradient(180deg, #09142a, #0b162f);
+}
+.footer__inner {
+  min-height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.footer__inner small {
+  color: var(--muted);
+}
+.footer__nav a {
+  margin-left: 12px;
+  color: #cfe4ff;
+}
+.footer__nav a:hover {
+  color: #ffffff;
+}
+
+/* Botão de inscrição no card */
+.btn--subscribe {
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(0, 138, 197, 0.16);
+}
+
+.btn--subscribed {
+  background: rgba(125, 255, 175, 0.14);
+  border-color: rgba(125, 255, 175, 0.28);
+}
+
+/* Botão perigo (remover) */
+.btn--danger {
+  background: rgba(255, 154, 154, 0.12);
+  border: 1px solid rgba(255, 154, 154, 0.22);
+}
+/* BOTÃO SAIR (LOGOUT) – versão compacta */
+.btn-logout {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: #cfe4ff;
+
+  /* 🔽 padding reduzido */
+  padding: 6px 10px;
+
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1; /* evita altura extra */
+  cursor: pointer;
+
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease,
+    transform 0.15s ease;
+}
+
+.btn-logout:hover {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.4);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.btn-logout:active {
+  transform: translateY(0);
+}
+
+.btn-logout:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(0, 138, 197, 0.35);
+}
+
+/* NAV DO HEADER */
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 18px; /* 👈 espaçamento entre TODOS os itens */
+}
+
+/* links do menu */
+.nav a {
+  color: #cfe4ff;
+  text-decoration: none; /* 👈 remove sublinhado */
+  font-size: 0.95rem;
+  font-weight: 600;
+  position: relative;
+  transition: color 0.2s ease;
+}
+
+/* hover clean (sem underline) */
+.nav a:hover {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/* garante que não volte sublinhado em browsers chatos */
+.nav a::after {
+  content: none;
+}
+/* Saudação do usuário no Header */
+.nav__user {
+  color: #cfe4ff;
+  font-size: 0.9rem;
+  opacity: 0.85;
+  white-space: nowrap;
+}
+
+.nav__user strong {
+  font-weight: 700;
+  color: #ffffff;
+}
